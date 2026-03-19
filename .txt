@@ -1,0 +1,12 @@
+set of rules
+Name of python : cpython
+python.org
+c, c++, java = Block Structure
+Numeric data type
+Factorial 946
+
+ //  Flore division
+
+self py
+ this.java
+ this-> c++

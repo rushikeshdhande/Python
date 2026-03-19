@@ -1,0 +1,23 @@
+
+def SumDigits(No):
+    Digit = 0
+    iSum = 0
+    while(No !=  0):
+        Digit = No % 10
+        iSum = iSum + Digit
+        No = No // 10  # issue
+    return iSum
+
+def main():
+    
+    No = 0
+    
+    print("enter number : ")
+    No = int(input())
+    
+    Ret = SumDigits(No)
+    
+    print("Summation of digits : ", Ret)
+    
+     
+main()
